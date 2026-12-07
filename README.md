@@ -21,18 +21,6 @@ A responsive, performance-optimised portfolio website built with **React** and *
 | **Live site** | https://coruscating-shortbread-90635b.netlify.app |
 | **Repository** | https://github.com/shalini0398-star/portfolio |
 
-## Screenshots
-
-| Desktop (1280px) | Tablet (768px) | Mobile (375px) |
-|---|---|---|
-| ![Desktop home](docs/screenshots/desktop-home.png) | ![Tablet home](docs/screenshots/tablet-home.png) | ![Mobile home](docs/screenshots/mobile-home.png) |
-
-| Projects (desktop) | Mobile menu | Contact form validation |
-|---|---|---|
-| ![Projects](docs/screenshots/desktop-projects.png) | ![Mobile menu](docs/screenshots/mobile-menu-open.png) | ![Validation](docs/screenshots/desktop-contact-validation.png) |
-
-Full-page captures: `docs/screenshots/desktop-full-page.png`, `tablet-full-page.png`, `mobile-full-page.png`.
-
 ## Features
 
 - **Sections:** Hero, About Me, Projects (cards with tags, demo and code links), Skills (progress bars), Resume (experience, education, PDF download), Contact (validated form).
